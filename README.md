@@ -171,3 +171,4 @@ El sistema está diseñado para ser extensible:
 ## Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo LICENSE para más detalles.
+edit
